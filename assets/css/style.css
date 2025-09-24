@@ -1,0 +1,18 @@
+
+body {
+	background-color:pink;
+	color:purple;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	height:100vh;
+	font-size:100px;
+}
+div span{
+	transition:all .3s ease-in-out;
+	cursor:pointer;
+	display:inline-block;
+}
+div span:hover,span:focus,span:active{
+	transform: translatey(-10px) rotate(-10deg) scale(1.5);
+}
